@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- icon of website ==> Cart -->
+    <link rel="shortcut icon" type="image/x-icon" href="../images/logo-photo.webp">
+    <!-- For Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100;0,200;0,300;0,400;0,500;0,700;0,900;1,400&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Clicker+Script&family=Jost:ital,wght@0,100;0,200;0,300;0,400;0,500;0,700;0,900;1,400&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="../css/all.css">
+    <link rel="stylesheet" href="../css/login.css">
+    <!-- Title -->
+    <title> Shop | Login </title>
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="logo"> <i class="fa-brands fa-42-group"></i> Fashion </div>
+        <button class="back" onclick="window.location.href='../index.html'">Go to Shop</button>
+    </header>
+    <!-- LOGIN FORM -->
+    <div class="form-container">
+        <h2>Log In</h2>
+        <form>
+            <div class="input-group">
+                <label>Email</label>
+                <input type="email" placeholder="Enter your email" required>
+            </div>
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password" placeholder="Enter your password" required>
+            </div>
+            <div class="checkbox-group">
+                <input type="checkbox" id="remember">
+                <label for="remember">Remember me</label>
+            </div>
+            <button class="main-btn">Log In</button>
+            <p class="form-text">
+                Don't have an account?
+                <a href="register.html">Register</a>
+            </p>
+        </form>
+    </div>
+    <script src="../js/login.js"></script>
+</body>
+</html>
